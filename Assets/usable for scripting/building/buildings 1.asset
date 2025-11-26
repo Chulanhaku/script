@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7dcf02d56629322408993c8cd57547cf, type: 3}
+  m_Name: buildings 1
+  m_EditorClassIdentifier: 
+  <name1>k__BackingField: store
+  <bdtile>k__BackingField: {fileID: 11400000, guid: 2d507ac2453b2cd4e83e24f691162612, type: 2}
+  <tileoffset>k__BackingField: {x: 0, y: 0, z: 0}
+  <previewspri>k__BackingField: {fileID: -7804289570077152316, guid: 36060adfa3d76cd4fa0371843a8dd38c, type: 3}
+  <uiicon>k__BackingField: {fileID: -6165380096266195606, guid: 36060adfa3d76cd4fa0371843a8dd38c, type: 3}
+  <gameob>k__BackingField: {fileID: 0}
+  buildingtype: 2

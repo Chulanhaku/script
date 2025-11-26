@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7dcf02d56629322408993c8cd57547cf, type: 3}
+  m_Name: mannequin
+  m_EditorClassIdentifier: 
+  <name1>k__BackingField: Mannequin
+  <bdtile>k__BackingField: {fileID: 11400000, guid: 2847cdada8fc6fc409ef5847d066b581, type: 2}
+  <tileoffset>k__BackingField: {x: 0, y: 0, z: 0}
+  <previewspri>k__BackingField: {fileID: -1359846378552193553, guid: b21b13527dbe9674aae53e0336db4980, type: 3}
+  <uiicon>k__BackingField: {fileID: -1359846378552193553, guid: b21b13527dbe9674aae53e0336db4980, type: 3}
+  <gameob>k__BackingField: {fileID: 0}
+  buildingtype: 3
+  <descirbe>k__BackingField: factory \n cost 10 peoplerate 100 gold \n provide +10
+    goldrate/s

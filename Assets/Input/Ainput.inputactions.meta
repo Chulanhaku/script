@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d67d3b5963d7d1a49929b8f779b41b93
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 8404be70184654265930450def6a9037, type: 3}
+  generateWrapperCode: 1
+  wrapperCodePath: "Assets/\u811A\u672C/input/Ainput.cs"
+  wrapperClassName: 
+  wrapperCodeNamespace: GameInput
